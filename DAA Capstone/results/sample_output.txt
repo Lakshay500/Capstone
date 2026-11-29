@@ -1,0 +1,35 @@
+
+==============================================================
+                 MINI-COURIER PLANNER
+==============================================================
+
+1. PARCEL PRIORITISATION (MERGE SORT)
+  P103    priority=5  deadline=2h
+  P101    priority=5  deadline=3h
+  P105    priority=4  deadline=4h
+  P102    priority=4  deadline=5h
+  P104    priority=3  deadline=8h
+  P106    priority=2  deadline=9h
+
+2. OPTIMAL PACKING (0/1 KNAPSACK - DYNAMIC PROGRAMMING)
+  Capacity: 15 kg
+  Selected: P103, P101, P105
+  Weight:   15 kg
+  Value:    160
+
+3. SHORTEST PATHS FROM DEPOT (DIJKSTRA)
+  DEPOT    distance=   0.0 km  path=DEPOT
+  A        distance=   4.0 km  path=DEPOT -> A
+  B        distance=   7.0 km  path=DEPOT -> B
+  C        distance=   9.0 km  path=DEPOT -> C
+  D        distance=   8.0 km  path=DEPOT -> D
+  E        distance=   6.0 km  path=DEPOT -> E
+
+4. DELIVERY TOUR (NEAREST-NEIGHBOUR TSP APPROXIMATION)
+  Route: DEPOT -> A -> E -> C -> DEPOT
+  Total route distance: 25.0 km
+
+Note: nearest-neighbour is a heuristic; it does not guarantee the optimal TSP tour.
+==============================================================
+
+JSON results saved to results/sample_result.json

@@ -1,0 +1,74 @@
+
+==============================================================
+                 MINI-COURIER PLANNER
+==============================================================
+
+1. PARCEL PRIORITISATION (MERGE SORT)
+  L024    priority=5  deadline=1h
+  L014    priority=5  deadline=3h
+  L039    priority=5  deadline=4h
+  L004    priority=5  deadline=5h
+  L029    priority=5  deadline=6h
+  L019    priority=5  deadline=8h
+  L009    priority=5  deadline=10h
+  L034    priority=5  deadline=11h
+  L013    priority=4  deadline=2h
+  L038    priority=4  deadline=3h
+  L003    priority=4  deadline=4h
+  L028    priority=4  deadline=5h
+  L018    priority=4  deadline=7h
+  L008    priority=4  deadline=9h
+  L033    priority=4  deadline=10h
+  L023    priority=4  deadline=12h
+  L012    priority=3  deadline=1h
+  L037    priority=3  deadline=2h
+  L002    priority=3  deadline=3h
+  L027    priority=3  deadline=4h
+  L017    priority=3  deadline=6h
+  L007    priority=3  deadline=8h
+  L032    priority=3  deadline=9h
+  L022    priority=3  deadline=11h
+  L036    priority=2  deadline=1h
+  L001    priority=2  deadline=2h
+  L026    priority=2  deadline=3h
+  L016    priority=2  deadline=5h
+  L006    priority=2  deadline=7h
+  L031    priority=2  deadline=8h
+  L021    priority=2  deadline=10h
+  L011    priority=2  deadline=12h
+  L025    priority=1  deadline=2h
+  L015    priority=1  deadline=4h
+  L040    priority=1  deadline=5h
+  L005    priority=1  deadline=6h
+  L030    priority=1  deadline=7h
+  L020    priority=1  deadline=9h
+  L010    priority=1  deadline=11h
+  L035    priority=1  deadline=12h
+
+2. OPTIMAL PACKING (0/1 KNAPSACK - DYNAMIC PROGRAMMING)
+  Capacity: 50 kg
+  Selected: L024, L029, L019, L009, L038, L028, L018, L023, L012, L037, L027, L022, L036, L021, L011, L020, L010
+  Weight:   50 kg
+  Value:    1233
+
+3. SHORTEST PATHS FROM DEPOT (DIJKSTRA)
+  DEPOT    distance=   0.0 km  path=DEPOT
+  N1       distance=  12.0 km  path=DEPOT -> N7 -> N4 -> N1
+  N2       distance=  11.0 km  path=DEPOT -> N2
+  N3       distance=   6.0 km  path=DEPOT -> N3
+  N4       distance=   7.0 km  path=DEPOT -> N7 -> N4
+  N5       distance=  11.0 km  path=DEPOT -> N7 -> N5
+  N6       distance=   9.0 km  path=DEPOT -> N3 -> N6
+  N7       distance=   5.0 km  path=DEPOT -> N7
+  N8       distance=  11.0 km  path=DEPOT -> N3 -> N10 -> N8
+  N9       distance=   9.0 km  path=DEPOT -> N7 -> N9
+  N10      distance=   8.0 km  path=DEPOT -> N3 -> N10
+
+4. DELIVERY TOUR (NEAREST-NEIGHBOUR TSP APPROXIMATION)
+  Route: DEPOT -> N7 -> N4 -> N1 -> N8 -> N10 -> N3 -> N9 -> N2 -> N5 -> DEPOT
+  Total route distance: 46.0 km
+
+Note: nearest-neighbour is a heuristic; it does not guarantee the optimal TSP tour.
+==============================================================
+
+JSON results saved to results/large_result.json

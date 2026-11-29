@@ -1,0 +1,131 @@
+{
+  "sorted_parcels": [
+    {
+      "id": "P103",
+      "weight": 5,
+      "value": 55,
+      "priority": 5,
+      "deadline_hours": 2,
+      "destination": "C"
+    },
+    {
+      "id": "P101",
+      "weight": 4,
+      "value": 40,
+      "priority": 5,
+      "deadline_hours": 3,
+      "destination": "A"
+    },
+    {
+      "id": "P105",
+      "weight": 6,
+      "value": 65,
+      "priority": 4,
+      "deadline_hours": 4,
+      "destination": "E"
+    },
+    {
+      "id": "P102",
+      "weight": 7,
+      "value": 70,
+      "priority": 4,
+      "deadline_hours": 5,
+      "destination": "B"
+    },
+    {
+      "id": "P104",
+      "weight": 3,
+      "value": 25,
+      "priority": 3,
+      "deadline_hours": 8,
+      "destination": "D"
+    },
+    {
+      "id": "P106",
+      "weight": 2,
+      "value": 20,
+      "priority": 2,
+      "deadline_hours": 9,
+      "destination": "A"
+    }
+  ],
+  "selected_parcels": [
+    {
+      "id": "P103",
+      "weight": 5,
+      "value": 55,
+      "priority": 5,
+      "deadline_hours": 2,
+      "destination": "C"
+    },
+    {
+      "id": "P101",
+      "weight": 4,
+      "value": 40,
+      "priority": 5,
+      "deadline_hours": 3,
+      "destination": "A"
+    },
+    {
+      "id": "P105",
+      "weight": 6,
+      "value": 65,
+      "priority": 4,
+      "deadline_hours": 4,
+      "destination": "E"
+    }
+  ],
+  "total_value": 160,
+  "total_weight": 15,
+  "shortest_paths": {
+    "DEPOT": {
+      "distance": 0.0,
+      "path": [
+        "DEPOT"
+      ]
+    },
+    "A": {
+      "distance": 4.0,
+      "path": [
+        "DEPOT",
+        "A"
+      ]
+    },
+    "B": {
+      "distance": 7.0,
+      "path": [
+        "DEPOT",
+        "B"
+      ]
+    },
+    "C": {
+      "distance": 9.0,
+      "path": [
+        "DEPOT",
+        "C"
+      ]
+    },
+    "D": {
+      "distance": 8.0,
+      "path": [
+        "DEPOT",
+        "D"
+      ]
+    },
+    "E": {
+      "distance": 6.0,
+      "path": [
+        "DEPOT",
+        "E"
+      ]
+    }
+  },
+  "route": [
+    "DEPOT",
+    "A",
+    "E",
+    "C",
+    "DEPOT"
+  ],
+  "route_distance": 25.0
+}
